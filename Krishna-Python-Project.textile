@@ -24,8 +24,8 @@ def get_columns(results):
     return df
 
 
-sf = Salesforce(username='krishnab.fullstack@gmail.com', security_token='nUzujSCenL1BW00N43otYoES',
-                   password='n01398351', organizationId='00D460000016PZD')  # optional parameter: sandbox=True
+sf = Salesforce(username='', security_token='nUzujSCenL1BW00N43otYoES',
+                   password='', organizationId='')  # optional parameter: sandbox=True
 
 
 result = sf.query("select id, name from recordType where sobjecttype='account'")
