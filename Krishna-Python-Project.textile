@@ -24,7 +24,7 @@ def get_columns(results):
     return df
 
 
-sf = Salesforce(username='', security_token='nUzujSCenL1BW00N43otYoES',
+sf = Salesforce(username='', security_token='',
                    password='', organizationId='')  # optional parameter: sandbox=True
 
 
